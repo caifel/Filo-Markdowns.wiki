@@ -53,6 +53,42 @@ Estructura de las relaciones : Simbólica e indirecta (trabajo del sueño) vs. f
 
 7. 
 
+Término mayor (P) : "herramientas para comprender el inconsciente".
+Término medio (M) : "métodos interpretativos".
+Término menor (S) : "psicoanálisis freudiano".
+El esquema formal sería:
+
+Premisa mayor: Todos los M son P.
+("Todos los métodos interpretativos son herramientas para comprender el inconsciente.")
+Premisa menor: Todos los S son M.
+("El psicoanálisis freudiano es un método interpretativo.")
+Conclusión: Todos los S son P.
+("Por lo tanto, el psicoanálisis freudiano es una herramienta para comprender el inconsciente.")
+
+8.
+
+a) Sí, hay un razonamiento lógico implícito.
+b) Las premisas son:
+Dificultad para distinguir entre contenido manifiesto y pensamientos latentes.
+Los lectores ignoraban la necesidad de interpretación.
+Los analistas ahora interpretan, pero caen en otro error.
+c) La conclusión es:
+"Buscan la esencia del sueño en este contenido latente y descuidan así el distingo entre pensamientos oníricos latentes y trabajo del sueño."
+d) El orden del razonamiento es narrativo: primero se describe el problema inicial, luego un error previo, después un avance parcial con un nuevo error, y finalmente la conclusión.
+
+9.
+
+a) Sí, hay un razonamiento implícito.
+b) Las premisas son:
+El deseo inconsciente es el núcleo más oculto del sueño.
+Este núcleo se articula a través de un trabajo de disimulación del pensamiento latente.
+Este trabajo de disimulación ocurre mediante el traslado del núcleo-contenido al jeroglífico del sueño.
+c) La conclusión es:
+"Esta es entonces la paradoja básica del sueño..."
+d) El orden del razonamiento es deductivo: primero se presentan las premisas y luego se llega a la conclusión.
+
+10.
+
 
 
 
