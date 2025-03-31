@@ -7,10 +7,11 @@
 
 2.
 
-Economía : el estudio de los sistemas productivos y de distribución.
-Política : la relación entre economía y poder.
-Clásica : la etapa histórica y teórica del pensamiento económico.
-Burguesa : la ideología que refleja los intereses de la clase dominante.
+Es un concepto compuesto: Formado por varios conceptos simples que se combinan.
+Es un concepto determinado: Tiene límites claros en cuanto a su extensión y comprensión.
+Es un concepto abstracto: Se refiere a ideas y teorías, no a objetos físicos.
+Es un concepto relacional: Establece relaciones entre sus componentes.
+Es un concepto clasificatorio: Sirve para clasificar y distinguir diferentes corrientes de pensamiento económico.
 
 3.
 
@@ -88,6 +89,18 @@ c) La conclusión es:
 d) El orden del razonamiento es deductivo: primero se presentan las premisas y luego se llega a la conclusión.
 
 10.
+
+a) Sí, están presentes conceptos , juicios y un razonamiento implícito .
+b) Ejemplos:
+Concepto: "Forma-mercancía".
+Juicio: "Es necesario analizar la génesis de la forma-mercancía."
+Razonamiento:
+Premisa 1: Para comprender un fenómeno económico, es necesario analizar su génesis.
+Premisa 2: La forma-mercancía es un fenómeno económico central.
+Conclusión: Por lo tanto, hemos de dar un paso crucial y analizar la génesis de la forma-mercancía.
+El texto contiene conceptos, juicios y un razonamiento implıcito.
+​
+
 
 
 
