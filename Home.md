@@ -1,1 +1,1 @@
-https://docs.google.com/presentation/d/e/2PACX-1vQ4yrmeuStD6WJDXxa5dfIi1boyWbnZAGq6ZA_EtoNNSbv9nWyjLMDRa_y4k2py69VR5I_rvJJn6o_A/pub?slide=id.g13c7f5c3f0_0_1
+https://docs.google.com/presentation/d/e/2PACX-1vQ1E1czQAWd6ih-3HWVQIX6XnIb1ENXKfNnB_DCWKXYJnfWHrSDpS-j_mR_IjFuKJ5k5kZgaOs95GXo/pub?start=false&loop=false&delayms=3000&slide=id.p
